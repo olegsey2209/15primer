@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\1\\Desktop\\WpfApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{13A9E7CA-A30C-4EE7-94D1-05A54A4B4386}|WpfApp1\\WpfApp1.csproj|c:\\users\\1\\desktop\\wpfapp1\\wpfapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13A9E7CA-A30C-4EE7-94D1-05A54A4B4386}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13A9E7CA-A30C-4EE7-94D1-05A54A4B4386}|WpfApp1\\WpfApp1.csproj|c:\\users\\1\\desktop\\wpfapp1\\wpfapp1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{13A9E7CA-A30C-4EE7-94D1-05A54A4B4386}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13A9E7CA-A30C-4EE7-94D1-05A54A4B4386}|WpfApp1\\WpfApp1.csproj|c:\\users\\1\\desktop\\wpfapp1\\wpfapp1\\service\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13A9E7CA-A30C-4EE7-94D1-05A54A4B4386}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\service\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13A9E7CA-A30C-4EE7-94D1-05A54A4B4386}|WpfApp1\\WpfApp1.csproj|c:\\users\\1\\desktop\\wpfapp1\\wpfapp1\\wpfapp1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{13A9E7CA-A30C-4EE7-94D1-05A54A4B4386}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\wpfapp1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13A9E7CA-A30C-4EE7-94D1-05A54A4B4386}|WpfApp1\\WpfApp1.csproj|c:\\users\\1\\desktop\\wpfapp1\\wpfapp1\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{13A9E7CA-A30C-4EE7-94D1-05A54A4B4386}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13A9E7CA-A30C-4EE7-94D1-05A54A4B4386}|WpfApp1\\WpfApp1.csproj|c:\\users\\1\\desktop\\wpfapp1\\wpfapp1\\models\\demodbfirstcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13A9E7CA-A30C-4EE7-94D1-05A54A4B4386}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\models\\demodbfirstcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13A9E7CA-A30C-4EE7-94D1-05A54A4B4386}|WpfApp1\\WpfApp1.csproj|c:\\users\\1\\desktop\\wpfapp1\\wpfapp1\\models\\form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13A9E7CA-A30C-4EE7-94D1-05A54A4B4386}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\models\\form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\WpfApp1\\WpfApp1\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp1\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\1\\Desktop\\WpfApp1\\WpfApp1\\MainWindow.xaml",
+              "RelativeToolTip": "WpfApp1\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-07T12:25:01.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WpfApp1",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\WpfApp1\\WpfApp1\\WpfApp1.csproj",
+              "RelativeDocumentMoniker": "WpfApp1\\WpfApp1.csproj",
+              "ToolTip": "C:\\Users\\1\\Desktop\\WpfApp1\\WpfApp1\\WpfApp1.csproj",
+              "RelativeToolTip": "WpfApp1\\WpfApp1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-07T12:58:09.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\WpfApp1\\WpfApp1\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\WpfApp1\\WpfApp1\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp1\\MainWindow.xaml.cs",
+              "ViewState": "AgIAACkAAAAA/v///38XwDIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T12:24:52.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DemoDbFirstContext.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\WpfApp1\\WpfApp1\\Models\\DemoDbFirstContext.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Models\\DemoDbFirstContext.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\WpfApp1\\WpfApp1\\Models\\DemoDbFirstContext.cs",
+              "RelativeToolTip": "WpfApp1\\Models\\DemoDbFirstContext.cs",
+              "ViewState": "AgIAAAkAAAAgMzMzM9MwwBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T12:40:55.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DBService.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\WpfApp1\\WpfApp1\\Service\\DBService.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Service\\DBService.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\WpfApp1\\WpfApp1\\Service\\DBService.cs",
+              "RelativeToolTip": "WpfApp1\\Service\\DBService.cs",
+              "ViewState": "AgIAAAcAAABAAAAAAIAWwA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T12:58:38.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\WpfApp1\\WpfApp1\\App.xaml",
+              "RelativeDocumentMoniker": "WpfApp1\\App.xaml",
+              "ToolTip": "C:\\Users\\1\\Desktop\\WpfApp1\\WpfApp1\\App.xaml",
+              "RelativeToolTip": "WpfApp1\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-07T12:47:35.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\WpfApp1\\WpfApp1\\Models\\Form.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Models\\Form.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\WpfApp1\\WpfApp1\\Models\\Form.cs",
+              "RelativeToolTip": "WpfApp1\\Models\\Form.cs",
+              "ViewState": "AgIAAAoAAAAA///////1vwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T12:44:10.351Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
